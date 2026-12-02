@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# Stationary-Store
-=======
 # Stationary Hub BD
 
 A fresh Laravel 11 stationery e-commerce starter built for PHP 8.2+, MySQL and XAMPP on Windows.
@@ -65,4 +62,3 @@ To use `http://stationary-hub-bd.test` without `/public`, configure an Apache Vi
 - The payment flow currently supports cash on delivery only. No payment gateway, email/SMS service, coupon engine, or image upload workflow is configured.
 - The admin interface currently supports adding products by image URL and deleting products. Category creation/editing, customer management and inventory reports are not included yet.
 - Use HTTPS, a unique strong admin password, secure environment settings, backups and proper payment integration before any public launch.
->>>>>>> 9e581c9 (Add stationary-hub-bd Laravel project)
