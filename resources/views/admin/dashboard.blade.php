@@ -1,0 +1,5 @@
+@extends('layouts.app')
+@section('title','Admin dashboard')
+@section('content')
+<section class="content-page"><span class="eyebrow" style="font-size: 11px;">STORE CONTROL</span><h1>Admin Dashboard</h1><div class="admin-nav"><a href="{{ route('admin.products') }}" style="font-size: 17px;">Manage products</a><a href="{{ route('admin.orders') }}" style="font-size: 17px;">Manage orders</a><a href="{{ route('home') }}" style="font-size: 17px;">View storefront ↗</a></div><div class="stats-grid"><div class="stat-card"><small>Products</small><strong>{{ $products }}</strong></div><div class="stat-card"><small>Total orders</small><strong>{{ $orders }}</strong></div><div class="stat-card"><small>Pending orders</small><strong>{{ $pending }}</strong></div><div class="stat-card"><small>Revenue (active orders)</small><strong>৳{{ number_format($revenue,2) }}</strong></div></div></section>
+@endsection
