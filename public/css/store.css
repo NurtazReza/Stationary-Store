@@ -40,7 +40,7 @@ html[data-theme=dark] h1 em{color:#c1d2a0}
 .hero-card{position:absolute;background:#fffdf5;color:#34392f;box-shadow:0 16px 35px #34412c24;padding:23px;width:150px;height:190px;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(-9deg);font-family:'Playfair Display';font-size:22px}
 .hero-card span{font-size:32px;color:#8b9c6e}
 .card-one{left:15%;top:24px}
-.card-two{right:12%;bottom:10px;transform:rotate(8deg);background:#e7b9a7}
+.card-two{right:12%;bottom:10px;transform:rotate(8deg);background:#5C2414}
 .hero-pencil{position:absolute;font-size:100px;transform:rotate(30deg);color:#c18b58;text-shadow:3px 4px 0 #775b42}
 .hero-sticker{position:absolute;right:4%;top:18px;background:#d5e49c;border-radius:50%;width:78px;height:78px;display:grid;place-items:center;text-align:center;font-size:11px;font-weight:700;letter-spacing:.08em;transform:rotate(12deg)}
 .category-strip,.product-section{padding:68px 7%}
