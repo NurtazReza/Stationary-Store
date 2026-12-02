@@ -49,7 +49,7 @@ A fresh Laravel 11 stationery e-commerce starter built for PHP 8.2+, MySQL and X
 
 ## Admin login
 - Email: `admin@stationaryhub.local`
-- Password: `password`
+- Password: `avada kedavra`
 
 **Immediately change the seeded admin password before using this on any network or production server.** This is a local-development starter, not a production deployment.
 
