@@ -45,7 +45,7 @@ A fresh Laravel 11 stationery e-commerce starter built for PHP 8.2+, MySQL and X
    C:\xampp\php\php.exe artisan key:generate
    C:\xampp\php\php.exe artisan migrate --seed
    ```
-8. Open `http://localhost/Stationary-Store-main/Stationary-Store-main/public/`.
+8. Open `http://localhost/Stationary-Store-main/Stationary-Store-main/public/`
 
 ## Admin login
 - Email: `admin@stationaryhub.local`
