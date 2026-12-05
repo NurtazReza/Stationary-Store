@@ -1,0 +1,6 @@
+
+<?php $__env->startSection('title','Admin dashboard'); ?>
+<?php $__env->startSection('content'); ?>
+<section class="content-page"><span class="eyebrow" style="font-size: 11px;">STORE CONTROL</span><h1>Admin Dashboard</h1><div class="admin-nav"><a href="<?php echo e(route('admin.products')); ?>" style="font-size: 17px;">Manage products</a><a href="<?php echo e(route('admin.orders')); ?>" style="font-size: 17px;">Manage orders</a><a href="<?php echo e(route('home')); ?>" style="font-size: 17px;">View storefront ↗</a></div><div class="stats-grid"><div class="stat-card"><small>Products</small><strong><?php echo e($products); ?></strong></div><div class="stat-card"><small>Total orders</small><strong><?php echo e($orders); ?></strong></div><div class="stat-card"><small>Pending orders</small><strong><?php echo e($pending); ?></strong></div><div class="stat-card"><small>Revenue (active orders)</small><strong>৳<?php echo e(number_format($revenue,2)); ?></strong></div></div></section>
+<?php $__env->stopSection(); ?>
+<?php echo $__env->make('layouts.app', array_diff_key(get_defined_vars(), ['__data' => 1, '__path' => 1]))->render(); ?><?php /**PATH C:\xampp\htdocs\Stationary_Hub_BD_Laravel_Source\stationary-hub-bd\resources\views/admin/dashboard.blade.php ENDPATH**/ ?>
