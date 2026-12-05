@@ -47,4 +47,8 @@
 
 </section>
 
+<<<<<<< HEAD
 @endsection
+=======
+@endsection
+>>>>>>> 83f87c4 (Add Laravel vendor dependencies)
